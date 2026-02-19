@@ -540,10 +540,3 @@ Rajveer Sanghavi
 
 Built to demonstrate strong backend engineering fundamentals with modern Java architecture.
 
----
-
-# 📌 Submission Notes
-
-- Public GitHub repository
-- Include UML diagram (above) in README
-- Submit via Pull Request as instructed
